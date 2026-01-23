@@ -1,0 +1,8 @@
+# Virtual environment
+venv/
+
+# Ignore the DataStreamVisualization_Workshop folder
+DataStreamVisualization_Workshop/
+
+export.sql
+machine_data.db
